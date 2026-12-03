@@ -1,1 +1,8 @@
-# Python-Assignment-4-250000101081
+# Python Programming Assignment 4 - B.Tech
+
+- **Name:** Shivang Rajwar
+- **Roll No:** 250000101081
+- **Branch:** CSE
+- **University:** UTU
+
+Solutions to Assignment 4 (Q01-Q50).
